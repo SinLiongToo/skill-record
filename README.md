@@ -6,9 +6,9 @@
 
 ## 🌟 核心特色
 
-1. **涵蓋雙生態 42 大自建與專案技能**：
-   - ⚡ **Antigravity 技能 (29 項)**：
-     - 全域技能 (19 項)：`audiobook-to-markdown`, `bilingual-site-sync`, `datasheet-fact-check`, `fde-ai-swe`, `financial-report-multiformat-analyzer`, `garmin-connect-track`, `generative_ui`, `resume-match-analyzer`, `semiconductor-data-analysis`, `shared-project-memory`, `static-site-audit`, `svg-technical-figures`, `taigi-picturebook-video`, `taigi-voice-verification`, `taiwanese-book-cover-studio`, `taiwanese-cultural-webapp`, `taiwanese-epub-publishing`, `taiwanese-moe-audio`, `web-speech-tts`
+1. **涵蓋雙生態 44 大自建與專案技能**：
+   - ⚡ **Antigravity 技能 (31 項)**：
+     - 全域技能 (21 項)：`audio-image-subtitle-video`, `audiobook-to-markdown`, `bilingual-site-sync`, `datasheet-fact-check`, `fde-ai-swe`, `financial-report-multiformat-analyzer`, `garmin-connect-track`, `generative_ui`, `resume-match-analyzer`, `semiconductor-data-analysis`, `shared-project-memory`, `static-site-audit`, `svg-technical-figures`, `taigi-picturebook-video`, `taigi-short-video-studio`, `taigi-voice-verification`, `taiwanese-book-cover-studio`, `taiwanese-cultural-webapp`, `taiwanese-epub-publishing`, `taiwanese-moe-audio`, `web-speech-tts`
      - 專案技能 (10 項)：`digital-archive-ebook-ui`, `google-translate-learning-workflow`, `lean-expert-workspace-manager`, `orid-decision-compass`, `priso-property-declarations`, `quarterly-earnings-batch-updater`, `rwd-compliance-checker`, `semiconductor-dashboard-perf`, `strait-watch-compass-dev`, `workplace-principles-workflow`
    - 🟣 **Claude Code 專案技能 (10 項)**：`emergency-card-editor`, `fintech-toolkit-dev`, `music-transcriber`, `radar-docs`, `run-dynamic-scheduler`, `run-fb-stt`, `run-taigi-tts`, `run-taigi-tug-of-war`, `ship`, `verify-stock-report`
    - 🌐 **跨平台通用技能 (3 項)**：`book-to-skill`, `column-book-publishing`, `portfolio-sync` (同時支援 Claude Code, Antigravity, Copilot CLI, Amp)
@@ -40,7 +40,7 @@
 本專案內建**零外洩公開展示發布機制**，執行 `python sync_skills.py` 時會自動於 **`docs/`** 目錄生成公開脫敏版本：
 
 - ✅ **徹底過濾敏感資訊**：徹底移除所有 `fullContent`（核心提示詞 Prompt）、移除所有本機路徑（`C:\Users\...`）、遮罩內部自動化腳本與機密指令。
-- ✅ **保持專業技術履歷展示**：完整保留 39 項技能名稱、雙生態來源徽章、技術標籤（LangGraph、Whisper、EPUB 3 等）、分類、高層次用途描述與中英雙語/暗色主題介面。
+- ✅ **保持專業技術履歷展示**：完整保留 44 項技能名稱、雙生態來源徽章、技術標籤（LangGraph、Whisper、EPUB 3 等）、分類、高層次用途描述與中英雙語/暗色主題介面。
 - 🚀 **一鍵發布步驟**：
   1. 將專案 commit 並 push 到 GitHub 儲存庫。
   2. 進入 GitHub Repo 的 **Settings** ➔ **Pages**。

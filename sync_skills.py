@@ -82,11 +82,11 @@ def parse_skill_markdown(filepath):
         when_to_use = description
 
     # Extract How to Use / Commands / Workflows
-    how_match = re.search(r"##\s*(?:[0-9]+\.\s*)?(?:How to Use|Workflow|Steps|At the start of a task|How to write|Verify|Automation|Web Canvas|Typography|Core code|Sequential queue|Automated test|Quick Start|Running|Serve|Modes of Operation|使用說明|Every change|Authentication|Incremental Synchronization|Visualization & Dual-Target Deployment Pipeline)[^\r\n]*\r?\n(.*?)(?=\r?\n##\s*[0-9]*\s*(?:Principles|Rules|Files|Patterns|Why speech|Common root|Frequent traps|Architecture|Content|Checklist|Notes|Supported Projects|3\.|4\.|5\.)|\Z)", content, re.DOTALL | re.IGNORECASE)
+    how_match = re.search(r"##\s*(?:[0-9]+\.\s*)?(?:How to Use|Workflow|Steps|步驟|快速啟動|At the start of a task|How to write|Verify|Automation|Web Canvas|Typography|Core code|Sequential queue|Automated test|Quick Start|Running|Serve|Modes of Operation|使用說明|Every change|Authentication|Incremental Synchronization|Visualization & Dual-Target Deployment Pipeline)[^\r\n]*\r?\n(.*?)(?=\r?\n##\s*[0-9]*\s*(?:Principles|Rules|Files|Patterns|Why speech|Common root|Frequent traps|踩過的坑|重跑規則|整合的既有|Architecture|Content|Checklist|Notes|Supported Projects|3\.|4\.|5\.)|\Z)", content, re.DOTALL | re.IGNORECASE)
     how_to_use = how_match.group(1).strip() if how_match else "請參照原始 SKILL.md 檔案操作。"
 
     # Extract Architecture / Content
-    arch_match = re.search(r"##\s*(?:[0-9]+\.\s*)?(?:Principles|Rules|Files|Patterns|Why speech|Common root causes|Frequent traps|Specification Matrix|Upstream Architecture|Resilient Audio|Architecture|Core Architecture|Typography|Blueprints|Philosophy|Content|核心內容|核心優勢|Figures|Physiological|Design notes)[^\r\n]*\r?\n(.*?)(?=\r?\n##\s*[0-9]*\s*(?:Workflow|Steps|How to Use|Quick Start|Verify|At the start|Core code|使用說明|Testing|Every change|Checklist|Notes|4\.|5\.)|\Z)", content, re.DOTALL | re.IGNORECASE)
+    arch_match = re.search(r"##\s*(?:[0-9]+\.\s*)?(?:Principles|Rules|Files|資料夾設定檔|重跑規則|踩過的坑|整合的既有|功能清單|API 端點|Patterns|Why speech|Common root causes|Frequent traps|Specification Matrix|Upstream Architecture|Resilient Audio|Architecture|Core Architecture|Typography|Blueprints|Philosophy|Content|核心內容|核心優勢|Figures|Physiological|Design notes)[^\r\n]*\r?\n(.*?)(?=\r?\n##\s*[0-9]*\s*(?:Workflow|Steps|步驟|快速啟動|How to Use|Quick Start|Verify|At the start|Core code|使用說明|Testing|Every change|Checklist|Notes|4\.|5\.)|\Z)", content, re.DOTALL | re.IGNORECASE)
     architecture = arch_match.group(1).strip() if arch_match else "詳細內部架構請參照本技能原始碼與相關模組。"
 
     return {
@@ -142,7 +142,9 @@ def get_category(name):
         "web-speech-tts": "Audio & Speech",
         "semiconductor-data-analysis": "Engineering & Quality",
         "taigi-voice-verification": "Audio & Speech",
-        "taigi-picturebook-video": "Audio & Speech"
+        "taigi-picturebook-video": "Audio & Speech",
+        "taigi-short-video-studio": "Audio & Speech",
+        "audio-image-subtitle-video": "Audio & Speech"
     }
     return cat_map.get(name, "Specialized Skill")
 
@@ -189,7 +191,9 @@ def get_icon(name):
         "web-speech-tts": "📱",
         "semiconductor-data-analysis": "🔬",
         "taigi-voice-verification": "🎙️",
-        "taigi-picturebook-video": "🎬"
+        "taigi-picturebook-video": "🎬",
+        "taigi-short-video-studio": "🎥",
+        "audio-image-subtitle-video": "🎞️"
     }
     return icon_map.get(name, "⚡")
 
@@ -236,7 +240,9 @@ def get_tags(name):
         "web-speech-tts": ["Web Speech API", "Text-to-Speech", "Mobile Audio", "LINE in-app browser", "iPhone Safari", "Android Chrome"],
         "semiconductor-data-analysis": ["Semiconductor ATE", "STDF", "HTOL/TC", "C1~C6 Drift", "AEC-Q001 PAT", "Wafer Map"],
         "taigi-voice-verification": ["Taigi TTS", "Tone Sandhi", "Audio QA", "CPS", "VAD Silence", "Meta MMS"],
-        "taigi-picturebook-video": ["Taigi TTS", "Picturebook Video", "POJ", "Meta MMS", "FFmpeg", "SRT Subtitles"]
+        "taigi-picturebook-video": ["Taigi TTS", "Picturebook Video", "POJ", "Meta MMS", "FFmpeg", "SRT Subtitles"],
+        "taigi-short-video-studio": ["Taigi TTS", "Short Video", "POJ", "SuíSiann", "Edge-TTS", "FFmpeg", "AI Translation"],
+        "audio-image-subtitle-video": ["Faster-Whisper", "OpenCC", "FFmpeg", "SRT Subtitles", "1080p Video", "NotebookLM"]
     }
     return tags_map.get(name, [name])
 
@@ -280,7 +286,9 @@ KNOWN_PROJECT_MAP = {
     "web-speech-tts": ["project_claude_circuit", "GARMIN_CONNET_TRACK", "台文教學互動app", "REVERSE_eng_translate_offline"],
     "semiconductor-data-analysis": ["sanity check"],
     "taigi-voice-verification": ["台文教學互動app", "四界行系列"],
-    "taigi-picturebook-video": ["台語繪本", "電子冊", "四界行系列"]
+    "taigi-picturebook-video": ["台語繪本", "電子冊", "四界行系列"],
+    "taigi-short-video-studio": ["台語短片", "台文教學互動app", "四界行系列"],
+    "audio-image-subtitle-video": ["audiobook_md_learn", "project_claude_TTS_SST", "NotebookLM 影音摘要"]
 }
 
 def scan_all_skills():

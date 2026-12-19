@@ -3,6 +3,32 @@
 window.PUBLIC_MODE = true;
 window.SKILLS_DATA = [
   {
+    "id": "audio-image-subtitle-video",
+    "name": "audio-image-subtitle-video",
+    "title": "音檔 + 一張圖 → 有字幕的影片",
+    "category": "Audio & Speech",
+    "agent": "Antigravity",
+    "icon": "🎞️",
+    "tags": [
+      "Faster-Whisper",
+      "OpenCC",
+      "FFmpeg",
+      "SRT Subtitles",
+      "1080p Video",
+      "NotebookLM"
+    ],
+    "description": "把「一個音檔 + 一張圖」做成有繁體中文字幕的 1080p 影片（MP4 + SRT）：faster-whisper 語音辨識、OpenCC 轉繁、錯字對照表、依標點切短句、圖片自動去白邊並置中於模糊背景、ffmpeg 燒入字幕。使用時機：使用者說「幫我上字幕／生成影音／做成影片」，資料夾內有音檔（m4a/mp3/wav，例如 NotebookLM 語音摘要、Podcast）和一張圖片時；或要修字幕、重出影片時。",
+    "whenToUse": "把「一個音檔 + 一張圖」做成有繁體中文字幕的 1080p 影片（MP4 + SRT）：faster-whisper 語音辨識、OpenCC 轉繁、錯字對照表、依標點切短句、圖片自動去白邊並置中於模糊背景、ffmpeg 燒入字幕。使用時機：使用者說「幫我上字幕／生成影音／做成影片」，資料夾內有音檔（m4a/mp3/wav，例如 NotebookLM 語音摘要、Podcast）和一張圖片時；或要修字幕、重出影片時。",
+    "projects": [
+      "audiobook_md_learn",
+      "project_claude_TTS_SST",
+      "NotebookLM 影音摘要"
+    ],
+    "path": "🔒 Protected Enterprise Repository",
+    "howToUse": "🛡️【公開技術展示】：本技能之完整提示詞工程 (System Prompts)、自動化腳本與底層設定檔依法規與專利資訊安全規範保護。如需進一步技術交流或企業諮詢，歡迎聯繫合作。",
+    "architecture": "🛡️【架構規範】：採用 Antigravity 與 Claude Code 雙生態 Spec-Driven 架構標準封裝，支援動態上下文管理與可重複調度之 AI 代理人工作流。"
+  },
+  {
     "id": "audiobook-to-markdown",
     "name": "audiobook-to-markdown",
     "title": "Audiobook to Markdown & Interactive Digital Library System",
@@ -571,6 +597,33 @@ window.SKILLS_DATA = [
     "architecture": "🛡️【架構規範】：採用 Antigravity 與 Claude Code 雙生態 Spec-Driven 架構標準封裝，支援動態上下文管理與可重複調度之 AI 代理人工作流。"
   },
   {
+    "id": "taigi-short-video-studio",
+    "name": "taigi-short-video-studio",
+    "title": "台語一日一句短片製作工具 (Tâi-gí Short Video Studio)",
+    "category": "Audio & Speech",
+    "agent": "Antigravity",
+    "icon": "🎥",
+    "tags": [
+      "Taigi TTS",
+      "Short Video",
+      "POJ",
+      "SuíSiann",
+      "Edge-TTS",
+      "FFmpeg",
+      "AI Translation"
+    ],
+    "description": "啟動或整合「台語一日一句短片製作工具 (Tâi-gí Short Video Studio)」HTML 互動介面，將台語句子（漢羅 + 白話字 POJ）、英文對照、多張時間軸配圖與自訂真人聲音／AI 語音，輸出為 9:16 / 16:9 / 1:1 短片（MP4 + SRT + WAV）。整合 Meta MMS-TTS (facebook/mms-tts-nan)、edge-tts 英文發音、AI 雙向翻譯（英/華 ↔ 台文）、AI 生圖（Pollinations / Gemini / OpenAI）、語音快取重新合成與 taigi-voice-verification 聲學品質檢驗。使用時機：使用者說「做台語短片／一日一句影片／開台語短片工具／台英雙語短片」或需要文字＋多圖時間軸＋台語/英文配音輸出 MP4 時。",
+    "whenToUse": "啟動或整合「台語一日一句短片製作工具 (Tâi-gí Short Video Studio)」HTML 互動介面，將台語句子（漢羅 + 白話字 POJ）、英文對照、多張時間軸配圖與自訂真人聲音／AI 語音，輸出為 9:16 / 16:9 / 1:1 短片（MP4 + SRT + WAV）。整合 Meta MMS-TTS (facebook/mms-tts-nan)、edge-tts 英文發音、AI 雙向翻譯（英/華 ↔ 台文）、AI 生圖（Pollinations / Gemini / OpenAI）、語音快取重新合成與 taigi-voice-verification 聲學品質檢驗。使用時機：使用者說「做台語短片／一日一句影片／開台語短片工具／台英雙語短片」或需要文字＋多圖時間軸＋台語/英文配音輸出 MP4 時。",
+    "projects": [
+      "台語短片",
+      "台文教學互動app",
+      "四界行系列"
+    ],
+    "path": "🔒 Protected Enterprise Repository",
+    "howToUse": "🛡️【公開技術展示】：本技能之完整提示詞工程 (System Prompts)、自動化腳本與底層設定檔依法規與專利資訊安全規範保護。如需進一步技術交流或企業諮詢，歡迎聯繫合作。",
+    "architecture": "🛡️【架構規範】：採用 Antigravity 與 Claude Code 雙生態 Spec-Driven 架構標準封裝，支援動態上下文管理與可重複調度之 AI 代理人工作流。"
+  },
+  {
     "id": "taigi-voice-verification",
     "name": "taigi-voice-verification",
     "title": "Taigi Voice Verification Skill (台語語音合成品質與長文完整度驗證技能)",
@@ -1073,4 +1126,4 @@ window.SKILLS_DATA = [
     "architecture": "🛡️【架構規範】：採用 Antigravity 與 Claude Code 雙生態 Spec-Driven 架構標準封裝，支援動態上下文管理與可重複調度之 AI 代理人工作流。"
   }
 ];
-window.SKILLS_SYNCED_AT = "2026-11-15 08:56";
+window.SKILLS_SYNCED_AT = "2026-12-19 15:46";
